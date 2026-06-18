@@ -13,7 +13,7 @@ This site presents a collection of my writings, all in one place.
 
   * [XorShift Jump 101, Part 1: Matrix Multiplication](xorshift-jump/matrix-multiplication/) \[2020-04-12\]
 
-  * [`System.Random` and Infinite Monkey Theorem](https://sergeykorop.github.io/monkey-typewriter/) \[2018-04-13\]
+  * [`System.Random` and Infinite Monkey Theorem](monkey-typewriter/) \[2018-04-13\]
 
 ## Notes
   * [Pitfall of `sizeof()` or How Wide is Your Byte?](notes/sizeof-unit/) \[2026-04-29\]
